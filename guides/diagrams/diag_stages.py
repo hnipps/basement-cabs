@@ -1,6 +1,7 @@
 """Diagrams for steps of guides/build that had words only.
 
   stage02-small-parts.svg      divider marks, packer, rail marks, door numbers
+  stage02-packer-cut.svg       step 2.10: cutting and marking door 1's packer
   stage03-tall-sides.svg       shelf-pin rows and hinge-plate holes on the two tall sides
   stage05-door-cups.svg        hinge cups on the back of the tall door and a TV door
   stage05-divider-plates.svg   hinge-plate holes on a divider's "H" face
@@ -136,6 +137,57 @@ def small_parts(path):
         c.text(x + w / 2, dy + 6.0 + h / 2, str(i + 1), size=13, weight="bold")
     c.text(dx, dy + 4.6, "1 is next to the tall cabinet,", size=10, anchor="start")
     c.text(dx, dy + 3.6, "6 is at the right wall", size=10, anchor="start")
+    return c.save(path)
+
+
+# ---------------------------------------------------------------------------
+def packer_cut(path):
+    """Step 2.10: cutting door 1's packer blank from a 5/8 offcut."""
+    c = Canvas(34, 18, scale=22.0, margin=0.6, flip_y=True,
+               title="Step 2.10 - cut door 1's hinge packer")
+    # offcut with the packer laid out on it, grain running the 11 way
+    ox, oy = 1.5, 2.0
+    OW, OH = 6.5, 13.0
+    c.rect(ox, oy, OW, OH, fill=MAT["waste"], stroke=GREY, sw=1.0, dash="5 3")
+    c.text(ox + OW / 2, oy + OH + 0.6, "5/8 spruce or MDF offcut", size=10, color=GREY)
+    px, py = ox + 0.0, oy + 0.0           # use two factory edges: no planing needed
+    c.rect(px, py, PK_W, PK_H, fill=MAT["spruce58"], sw=1.6)
+    for k in range(1, 8):                 # grain lines along the 11
+        xx = px + k * PK_W / 8
+        c.line(xx, py + 0.3, xx, py + PK_H - 0.3, stroke="#c8a870", sw=0.6)
+    c.text(px + PK_W / 2, py + PK_H / 2, "PACKER", size=12, rotate=-90, weight="bold")
+    c.line(px + PK_W, py - 0.4, px + PK_W, py + PK_H + 0.4, stroke=DIM, sw=1.2, dash="6 3")
+    c.line(px - 0.4, py + PK_H, px + OW * 0.75, py + PK_H, stroke=DIM, sw=1.2, dash="6 3")
+    c.text(ox + OW + 0.3, py + PK_H, "cut lines", size=9, anchor="start", color=DIM)
+    c.dim_h(px, px + PK_W, py - 0.9, witness=py, offset_px=12)
+    c.dim_v(py, py + PK_H, px - 0.8, witness=px)
+    c.text(px + 0.1, py + 0.35, "factory corner", size=8, anchor="start", color=GREY)
+
+    # face view with the marks to pencil on
+    fx, fy = 13.0, 2.0
+    _title(c, fx - 1.5, fy + PK_H + 2.0, "Exposed face (as seen from the right)")
+    c.rect(fx, fy, PK_W, PK_H, fill=MAT["spruce58"], sw=1.6)
+    c.text(fx + PK_W / 2, fy + PK_H + 0.6, "TOP", size=11, weight="bold", color=DIM)
+    c.text(fx + PK_W / 2, fy - 1.9, "BOTTOM (sits on line C)", size=11, weight="bold", color=DIM)
+    c.text(fx - 0.3, fy + PK_H / 2, "FRONT edge", size=10, rotate=-90, weight="bold", anchor="middle")
+    c.text(fx + PK_W + 0.5, fy + PK_H / 2, "wall side", size=10, rotate=-90, anchor="middle", color=GREY)
+    # where the plate holes will land later (Stage 5.13), relative to the packer's bottom end
+    hx = fx + 37 * MM
+    for h in PK_PLATES:
+        _hole_pair(c, hx, fy + (h - PK_BOT), r=2.6)
+    c.dim_v(fy, fy + PK_PLATES[0] - PK_BOT, fx + PK_W + 1.6, witness=fx + PK_W, offset_px=12)
+    c.dim_v(fy, fy + PK_PLATES[1] - PK_BOT, fx + PK_W + 3.4, witness=fx + PK_W, offset_px=12)
+    c.dim_h(fx, hx, fy - 0.9, text="37 mm", witness=fy, fit="left")
+    c.text(fx + PK_W + 4.4, fy + 4.0, "plate holes:", size=9, anchor="start", color=HOLE)
+    c.text(fx + PK_W + 4.4, fy + 3.3, "drill in Stage 5,", size=9, anchor="start", color=HOLE)
+    c.text(fx + PK_W + 4.4, fy + 2.6, "not now", size=9, anchor="start", color=HOLE)
+
+    # edge view: thickness
+    ex, ey = 27.0, 2.0
+    _title(c, ex - 1.5, ey + PK_H + 2.0, "Edge view")
+    c.rect(ex, ey, T58, PK_H, fill=MAT["spruce58"], sw=1.6)
+    c.dim_h(ex, ex + T58, ey - 0.9, witness=ey, offset_px=12)
+    c.text(ex - 0.4, ey + PK_H / 2, "glued face (to the tall side)", size=9, rotate=-90, color=GREY)
     return c.save(path)
 
 
@@ -419,6 +471,7 @@ def slab_screw(path):
 def build(outdir):
     jobs = [
         ("stage02-small-parts.svg", small_parts, "Divider marks, packer, rail marks, door numbers"),
+        ("stage02-packer-cut.svg", packer_cut, "Step 2.10: cutting and marking door 1's hinge packer"),
         ("stage03-tall-sides.svg", tall_sides, "Shelf-pin rows and hinge-plate holes on the two tall sides"),
         ("stage05-door-cups.svg", door_cups, "Hinge cups in the back face of the tall door and a TV door"),
         ("stage05-divider-plates.svg", divider_plates, "Hinge-plate holes on a divider's H face"),

@@ -54,6 +54,14 @@ NOTES = {
         "Mark one end of the 60-11/32 TV rail MIDDLE.",
         "Number the TV door blanks 1 to 6 on the back, 1 next to the tall cabinet.",
     ]),
+    "stage02-packer-cut.svg": ("Step 2.10: door 1's hinge packer", [
+        "One piece, 5/8 thick x 3 wide x 11 tall. Spruce offcut preferred (MDF also works). Grain runs the 11 way.",
+        "Lay it out on two factory edges of the offcut so only two cuts are needed. Leave the pencil line on the waste side.",
+        "Pencil FRONT on the 11 edge that will face the room, and TOP/BOTTOM on the ends. The plate holes are not centred: 1-1/2 and 8-7/8 up from the BOTTOM end.",
+        "Do not drill it now. Stage 5 glues it to the tall right side (bottom end on line C, front edge on the TV door plane) and then drills the plate holes 37 mm from the FRONT edge.",
+        "Screw it on with #8 x 1 (step 5.12): #8 x 1-1/4 reaches the inside face of the tall side.",
+        "Its exposed faces get 1 primer and 1 colour in Stage 6: it shows in bay 1 when door 1 opens.",
+    ]),
     # ---------------- Stage 3
     "stage03-tall-sides.svg": ("Stage 3, steps 3.1 to 3.8: holes in the tall sides", [
         "Both sides lie inside face up. Measure every height from the side's bottom edge.",

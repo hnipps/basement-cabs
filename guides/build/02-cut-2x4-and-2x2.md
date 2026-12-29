@@ -64,8 +64,11 @@ you get one of each length for the rear and one for the front.
 
 ### Small parts from offcuts
 
+![Step 2.10: cutting and marking door 1's hinge packer](../diagrams/stage02-packer-cut.svg)
+
 2.10. Cut door 1's hinge packer: 5/8 thick, 3 wide x 11 tall, from a 5/8 spruce offcut
-(an MDF offcut also works).
+(an MDF offcut also works). Pencil FRONT on the long edge that faces the room and
+TOP/BOTTOM on the ends; don't drill it yet (Stage 5).
 
 ### Finish the sheet parts (skip any you have already done)
 
