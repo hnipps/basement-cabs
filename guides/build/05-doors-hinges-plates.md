@@ -37,6 +37,8 @@ from the room, so with a door lying face down its hinge edge is on your right.
 
 ### Hinge cups
 
+![Hinge cups in the back face of the tall door and a TV door](../diagrams/stage05-door-cups.svg)
+
 5.4. Set a depth stop (not tape) on the 35 mm Forstner at 12.5 mm. That leaves 3 mm of
 the 5/8 MDF.
 
@@ -55,6 +57,8 @@ screws.
 
 ### Plates on the dividers
 
+![Hinge-plate holes on a divider's H face](../diagrams/stage05-divider-plates.svg)
+
 5.9. On each divider's "H" face, drill plate holes 37 mm back from the front edge,
 centred 1-1/2 and 8-7/8 above the divider's bottom edge. (The divider stands on the
 bottom, 2" above the door bottom, so these line up with cups 3-1/2 from the door ends.)
@@ -64,6 +68,8 @@ bottom, 2" above the door bottom, so these line up with cups 3-1/2 from the door
 through 1/2 ply.
 
 ### Door 1's packer on the tall cabinet
+
+![Door 1's packer on the tall right side, with its plate holes](../diagrams/stage05-packer.svg)
 
 Door 1's hinge edge sits 1/4 inside the tall cabinet's right face, and that face carries
 on 8-7/16 past the door, so no hinge on the face itself lands the door. The 5/8 packer

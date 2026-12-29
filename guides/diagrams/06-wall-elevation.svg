@@ -1,4 +1,4 @@
-<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1373 744' width='1373' height='744'><title>Guide 6 - rear wall front elevation: setting-out lines, stud band, fixings</title><defs><pattern id='waste' width='8' height='8' patternUnits='userSpaceOnUse' patternTransform='rotate(45)'><line x1='0' y1='0' x2='0' y2='8' stroke='#999' stroke-width='1'/></pattern></defs><rect width='100%' height='100%' fill='white'/>
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1373 1092' width='1373' height='1092'><title>Stage 7 - rear wall front elevation: setting-out lines, stud band, fixings</title><defs><pattern id='waste' width='8' height='8' patternUnits='userSpaceOnUse' patternTransform='rotate(45)'><line x1='0' y1='0' x2='0' y2='8' stroke='#999' stroke-width='1'/></pattern></defs><rect width='100%' height='100%' fill='white'/>
 <rect x='12.4' y='675.8' width='1347.7' height='18.6' fill='#b8b8b8' stroke='#111' stroke-width='0.8' opacity='1.0'/>
 <rect x='37.2' y='105.4' width='31.0' height='570.4' fill='#d0d0d0' stroke='#111' stroke-width='0.8' opacity='1.0'/>
 <rect x='1304.3' y='105.4' width='31.0' height='570.4' fill='#d0d0d0' stroke='#111' stroke-width='0.8' opacity='1.0'/>
@@ -116,4 +116,17 @@
 <rect x='662.6' y='69.7' width='47.4' height='12.5' fill='white' stroke='none'/>
 <text x='686.3' y='75.9' font-size='10' text-anchor='middle' fill='#c0392b' font-weight='normal' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>199-3/8</text>
 <text x='37.2' y='731.6' font-size='10' text-anchor='start' fill='#777' font-weight='normal' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>06-wall-elevation: rear wall, front elevation. All heights above the finished floor at the high spot.</text>
+<rect x='14.3' y='744.0' width='1343.9' height='333.6' fill='#f7f4ee' stroke='#111' stroke-width='1.2'/>
+<text x='28.6' y='785.6' font-size='29' font-weight='bold' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>Stage 7: mark the walls</text>
+<text x='75.4' y='832.9' font-size='26' text-anchor='end' font-weight='bold' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>1.</text>
+<text x='85.8' y='832.9' font-size='26' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>Mark stud centres between 4 and 20 off the floor, tape above the panelling</text>
+<text x='85.8' y='869.3' font-size='26' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>line.</text>
+<text x='75.4' y='905.7' font-size='26' text-anchor='end' font-weight='bold' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>2.</text>
+<text x='85.8' y='905.7' font-size='26' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>Find the left-wall studs and the right-wall stud 15 out for the bay 6 end</text>
+<text x='85.8' y='942.1' font-size='26' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>block.</text>
+<text x='75.4' y='978.5' font-size='26' text-anchor='end' font-weight='bold' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>3.</text>
+<text x='85.8' y='978.5' font-size='26' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>Find the floor high spot: all heights are from there.</text>
+<text x='75.4' y='1014.9' font-size='26' text-anchor='end' font-weight='bold' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>4.</text>
+<text x='85.8' y='1014.9' font-size='26' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>Line F 19-15/16 on both end walls. Level line E 19-7/16 along the rear wall.</text>
+<text x='85.8' y='1051.3' font-size='26' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>Mark A 4-15/16 and B 6-7/16 off line E with a tape.</text>
 </svg>

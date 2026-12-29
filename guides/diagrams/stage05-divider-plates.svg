@@ -1,0 +1,63 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 686 654' width='686' height='654'><title>Stage 5 - hinge-plate holes on a divider&#x27;s H (right) face</title><defs><pattern id='waste' width='8' height='8' patternUnits='userSpaceOnUse' patternTransform='rotate(45)'><line x1='0' y1='0' x2='0' y2='8' stroke='#999' stroke-width='1'/></pattern></defs><rect width='100%' height='100%' fill='white'/>
+<polygon points='101.2,376.2 439.5,376.2 439.5,178.2 406.5,178.2 406.5,101.2 101.2,101.2' fill='#f2e2c2' stroke='#111' stroke-width='1.5'/>
+<text x='303.3' y='238.7' font-size='60' text-anchor='middle' fill='#e8c8c0' font-weight='bold' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>H</text>
+<circle cx='133.5' cy='357.1' r='3.2' fill='#1f4e79' stroke='none'/>
+<circle cx='133.5' cy='329.3' r='3.2' fill='#1f4e79' stroke='none'/>
+<line x1='137.9' y1='343.2' x2='190.7' y2='323.4' stroke='#777' stroke-width='0.7'/>
+<text x='195.1' y='323.4' font-size='11' text-anchor='start' fill='#1f4e79' font-weight='normal' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>plate centre 1-1/2 up</text>
+<circle cx='133.5' cy='194.8' r='3.2' fill='#1f4e79' stroke='none'/>
+<circle cx='133.5' cy='167.1' r='3.2' fill='#1f4e79' stroke='none'/>
+<line x1='137.9' y1='180.9' x2='190.7' y2='161.1' stroke='#777' stroke-width='0.7'/>
+<text x='195.1' y='161.1' font-size='11' text-anchor='start' fill='#1f4e79' font-weight='normal' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>plate centre 8-7/8 up</text>
+<line x1='101.2' y1='79.2' x2='133.5' y2='79.2' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='98.4' y1='82.0' x2='104.0' y2='76.4' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='130.7' y1='82.0' x2='136.3' y2='76.4' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='101.2' y1='99.2' x2='101.2' y2='77.2' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<line x1='133.5' y1='99.2' x2='133.5' y2='77.2' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<rect x='137.5' y='73.0' width='97.0' height='12.5' fill='white' stroke='none'/>
+<text x='139.5' y='79.2' font-size='10' text-anchor='start' fill='#c0392b' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>1-15/32 (37 mm)</text>
+<line x1='79.2' y1='376.2' x2='79.2' y2='343.2' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='76.4' y1='379.0' x2='82.0' y2='373.4' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='76.4' y1='346.0' x2='82.0' y2='340.4' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='99.2' y1='376.2' x2='77.2' y2='376.2' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<line x1='99.2' y1='343.2' x2='77.2' y2='343.2' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<rect x='32.2' y='353.5' width='35.0' height='12.5' fill='white' stroke='none'/>
+<text x='65.2' y='359.7' font-size='10' text-anchor='end' fill='#c0392b' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>1-1/2</text>
+<line x1='48.4' y1='376.2' x2='48.4' y2='180.9' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='45.6' y1='379.0' x2='51.2' y2='373.4' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='45.6' y1='183.8' x2='51.2' y2='178.1' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='99.2' y1='376.2' x2='46.4' y2='376.2' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<line x1='99.2' y1='180.9' x2='46.4' y2='180.9' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<rect x='18.9' y='272.3' width='35.0' height='12.5' fill='white' stroke='none' transform='rotate(-90 36.4 278.6)'/>
+<text x='36.4' y='278.6' font-size='10' text-anchor='middle' fill='#c0392b' dominant-baseline='middle' font-family='Menlo, Consolas, monospace' transform='rotate(-90 36.4 278.6)'>8-7/8</text>
+<line x1='101.2' y1='398.2' x2='439.5' y2='398.2' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='98.4' y1='401.0' x2='104.0' y2='395.4' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='436.6' y1='401.0' x2='442.3' y2='395.4' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='101.2' y1='378.2' x2='101.2' y2='400.2' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<line x1='439.5' y1='378.2' x2='439.5' y2='400.2' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<rect x='249.7' y='404.0' width='41.2' height='12.5' fill='white' stroke='none'/>
+<text x='270.3' y='410.2' font-size='10' text-anchor='middle' fill='#c0392b' font-weight='normal' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>15-3/8</text>
+<line x1='465.9' y1='376.2' x2='465.9' y2='101.2' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='463.0' y1='379.0' x2='468.7' y2='373.4' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='463.0' y1='104.0' x2='468.7' y2='98.4' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='441.5' y1='376.2' x2='467.9' y2='376.2' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<line x1='441.5' y1='101.2' x2='467.9' y2='101.2' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<rect x='457.2' y='232.5' width='41.2' height='12.5' fill='white' stroke='none' transform='rotate(-90 477.9 238.7)'/>
+<text x='477.9' y='238.7' font-size='10' text-anchor='middle' fill='#c0392b' dominant-baseline='middle' font-family='Menlo, Consolas, monospace' transform='rotate(-90 477.9 238.7)'>12-1/2</text>
+<text x='101.2' y='48.4' font-size='11' text-anchor='start' fill='#111' font-weight='bold' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>FRONT edge (room)</text>
+<text x='439.5' y='48.4' font-size='11' text-anchor='end' fill='#111' font-weight='bold' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>REAR (wall), notch</text>
+<text x='270.3' y='429.0' font-size='11' text-anchor='middle' fill='#111' font-weight='normal' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>bottom edge (stands on the TV bottom, line C)</text>
+<rect x='7.7' y='466.4' width='671.0' height='179.6' fill='#f7f4ee' stroke='#111' stroke-width='1.2'/>
+<text x='15.4' y='488.8' font-size='15' font-weight='bold' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>Stage 5, steps 5.9 and 5.10: plates on the dividers</text>
+<text x='40.6' y='514.3' font-size='14' text-anchor='end' font-weight='bold' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>1.</text>
+<text x='46.2' y='514.3' font-size='14' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>On the H (right) face of dividers 1 to 5. Front edge on the left in</text>
+<text x='46.2' y='533.9' font-size='14' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>this view, notch on the right.</text>
+<text x='40.6' y='553.5' font-size='14' text-anchor='end' font-weight='bold' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>2.</text>
+<text x='46.2' y='553.5' font-size='14' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>Holes 37 mm back from the front edge, 32 mm apart, centred 1-1/2 and</text>
+<text x='46.2' y='573.1' font-size='14' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>8-7/8 above the divider&#x27;s bottom edge.</text>
+<text x='40.6' y='592.7' font-size='14' text-anchor='end' font-weight='bold' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>3.</text>
+<text x='46.2' y='592.7' font-size='14' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>Screws: 5 x 12 mm Euro or #6 x 1/2, pilot 2 mm, glue dab under each</text>
+<text x='46.2' y='612.3' font-size='14' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>plate.</text>
+<text x='40.6' y='631.9' font-size='14' text-anchor='end' font-weight='bold' fill='#c0392b' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>4.</text>
+<text x='46.2' y='631.9' font-size='14' fill='#c0392b' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>WARNING: the 15 mm screws in the hinge box come through 1/2 ply.</text>
+</svg>

@@ -27,7 +27,7 @@ T18 = 0.125            # 1/8" hardboard
 LUM = 1.5              # 2x2 SPF and 2x4 thickness, actual (CUTLIST 2x2 / 2x4 headings)
 RAIL_H = 3.5           # 2x4 actual width (CUTLIST "Solid lumber - 2x4 on hand")
 DRYWALL = 0.5          # 1/2 drywall (CUTLIST notes "Wall screws")
-STUD_D = LUM           # a 2x4 stud is 1-1/2 deep behind the drywall
+STUD_D = 3.5           # a 2x4 stud is 3-1/2 deep into the wall (1-1/2 is its face)
 SCREW_LEN = 4.0        # #10 x 4" wall screws (guide 3 step 2, CUTLIST notes)
 
 # --- tall cabinet (CUTLIST 5/8 spruce + 5/8 MDF + hardboard tables) ---------
@@ -199,7 +199,7 @@ def tall_box_section(path):
          ["tall hanging rail 17-1/8 x 3-1/2 (2x4),", "tight under the top, flush rear"]),
         ((q(TALL_D + T58 / 2), 64.0), 64.0, ["tall door, 5/8 MDF, rear face on", "the carcass front edge"]),
         ((TALL_D - PIN_INSET, 48.0), 48.0,
-         ["shelf pin rows, 1-15/32 from the front", "and rear edges (guide 4)"]),
+         ["shelf pin rows, 1-15/32 from the front", "and rear edges (drilled in Stage 3)"]),
         ((-T18 / 2, 32.0), 32.0, ["tall back, 1/8 hardboard,", "over the rear edges"]),
         ((LUM / 2, T58 + RAIL_H / 2), 13.0,
          ["tall hanging rail on the bottom", "at the rear, planed face to the rear"]),
@@ -298,7 +298,7 @@ def tall_box_front(path):
     kx = q(px0 + TALL_INNER + 4.0)
     c.leader(px0 + KEEP_CLEAR, q(py0 + KEEP_CLEAR), kx - 0.4, q(py0 + 7.0))
     c.label(kx, q(py0 + 7.0),
-            ["keep pockets 2 clear of the", "front-left corner: the hinge", "plates land there (guide 4)"],
+            ["keep pockets 2 clear of the", "front-left corner: the hinge", "plates land there (Stage 3)"],
             size=NOTE, anchor="start")
     _caption(c, -6.4, -7.4, "front elevation - pocket screw layout", anchor="start")
     return c.save(path)
@@ -308,7 +308,7 @@ def tall_box_front(path):
 # 3. TV ladder, cross-section through one bay
 # ---------------------------------------------------------------------------
 def ladder_section(path):
-    c = Sheet(39, 35, scale=23.0, flip_y=True, x_off=10.5, y_off=8.4,
+    c = Sheet(40.5, 35, scale=23.0, flip_y=True, x_off=12.0, y_off=8.4,
               title="TV ladder, cross-section through one bay (wall at left, floor at bottom)")
     FL = 1.1                                   # floor slab, drawing depth only
     stud0 = q(-DRYWALL - STUD_D)               # rear face of the stud
@@ -337,8 +337,8 @@ def ladder_section(path):
     kick_face = q(TV_DEPTH - KICK_RECESS)
     c.rect(q(kick_face - T58), 0, T58, KICK_H, fill=MAT["mdf58"], sw=1.4)
 
-    # #10 x 4 through the rail into the stud: 1-1/2 rail + 1/2 drywall = 2, then the
-    # stud is only 1-1/2 deep, so the last 1/2 of the screw comes out behind it.
+    # #10 x 4 through the rail into the stud: 1-1/2 rail + 1/2 drywall = 2, then 2 of
+    # screw in a 3-1/2 deep stud, 1-1/2 of stud left behind the tip.
     sc_y = q(LINE_D + RAIL_H / 2)
     sc_tip = q(LUM - SCREW_LEN)
     c.line(sc_tip, sc_y, LUM, sc_y, stroke="#8b3a00", sw=2.0)
@@ -347,10 +347,10 @@ def ladder_section(path):
     # lines A to F, labelled at the far left
     nudge = {"A": -0.30, "B": -0.38, "C": 0.38, "D": 0.0, "E": -0.42, "F": 0.42}
     for name, h, _what in LINES:
-        c.line(-2.9, h, TV_DEPTH + 0.9, h, stroke=HINGE, sw=0.8, dash="9,4")
+        c.line(q(stud0 - 1.4), h, TV_DEPTH + 0.9, h, stroke=HINGE, sw=0.8, dash="9,4")
         ly = h + nudge[name]
-        c.leader(-2.9, h, -3.2, ly, dot=False)
-        c.text(-3.4, ly, "%s  %s" % (name, f(h)), size=CAP, anchor="end", color=HINGE)
+        c.leader(q(stud0 - 1.4), h, q(stud0 - 1.7), ly, dot=False)
+        c.text(q(stud0 - 1.9), ly, "%s  %s" % (name, f(h)), size=CAP, anchor="end", color=HINGE)
 
     # front-side parts: labels down the right, leaders short and level
     lx = q(TV_DEPTH + 1.6)
@@ -373,8 +373,8 @@ def ladder_section(path):
         c.label(lx, ly, lines, size=NOTE, anchor="start")
 
     # rear-side parts: the rail mid-left, the two rear pieces bottom-left
-    c.leader(q(LUM / 2), 16.8, -3.2, 12.2)
-    c.label(-3.4, 12.4, ["TV hanging rail (2x4),", "60-21/64 x 3-1/2,", "top on line E"],
+    c.leader(q(LUM / 2), 16.8, q(stud0 - 1.7), 12.2)
+    c.label(q(stud0 - 1.9), 12.4, ["TV hanging rail (2x4),", "60-21/64 x 3-1/2,", "top on line E"],
             size=NOTE, anchor="end")
     c.leader(q(LUM / 2), q(LINE_A + LUM / 2), -1.1, 2.6)
     c.label(-1.4, 2.7, ["bottom rear stringer (2x2),", "tight to the wall, top on line B"],
@@ -388,7 +388,7 @@ def ladder_section(path):
     c.leader(-1.2, sc_y, -1.2, 24.4, dot=True)
     c.label(q(sc_tip + 0.3), 25.4,
             ["#10 x 4 through the rail into the stud: rail 1-1/2 + drywall 1/2 = 2 before",
-             "the stud, then only 1-1/2 of stud - the last 1/2 of the screw stands out behind it"],
+             "the stud, then 2 of screw in the 3-1/2 deep stud - nothing comes out the back"],
             size=NOTE, anchor="start")
     c.leader(NOTCH_IN, 18.4, 2.6, 21.4)
     c.label(2.8, 21.5, ["rail notch: 3-1/2 up x 1-1/2 in,", "rear top corner of every divider"],
@@ -521,7 +521,7 @@ def ladder_elevation(path):
     c.leader(q(DIV_LEFT[1] + T12), q(LINE_C + PLATE_UP[1]), q(DIV_LEFT[1] + 9.0), 29.0)
     c.label(q(DIV_LEFT[1] + 9.4), 29.2,
             ["hinge plates on every divider's right face and on the packer,",
-             "1-1/2 and 8-7/8 above the divider bottom (guide 4)"], size=NOTE, anchor="start")
+             "1-1/2 and 8-7/8 above the divider bottom (Stage 5)"], size=NOTE, anchor="start")
 
     # --- dimensions: joints above the ladder, positions below the drawing -----
     c.dim_h(0, RAIL_JOINTS[0], 41.0, text=f(RAIL_JOINTS[0]) + " rail joint 1 (in divider 2)",

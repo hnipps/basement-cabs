@@ -4,6 +4,8 @@ Stage 11 of 12 · [all stages](00-start-here.md)
 
 At least three days after the last paint.
 
+![Front elevation with every door closed: sizes and reveals](../diagrams/04-doors-closed-elevation.svg)
+
 11.1. Clip the tall door on. Check it is still 1/4 from the wall side and flush at the
 right; adjust if not. The screw nearest the door moves it in and out, the plate slot moves
 it up and down, the rear screw changes the cover.

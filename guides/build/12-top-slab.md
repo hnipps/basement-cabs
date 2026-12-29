@@ -8,6 +8,8 @@ and brings the run to 15 high.
 
 ### Fit
 
+![Slab pieces, joint, glue lines and screw positions](../diagrams/stage12-slab-plan.svg)
+
 12.1. Measure from the centre of divider 3 to the right wall at the top (nominal
 90-21/64). The right piece was cut 1/2 long (90-53/64) for this.
 
@@ -28,6 +30,8 @@ leaving a gap at the front.
 12.6. Glue: a bead along every divider top, every top-front stringer and the top of the
 three rails. At the rear, glue is the only fixing; a 4" screw up through a 2x4 is not an
 option.
+
+![The counterbored screw up through a top-front stringer](../diagrams/stage12-slab-screw.svg)
 
 12.7. Test one screw on an offcut: counterbore 1/2 diameter, 7/8 deep up into a 2x2,
 then a #8 x 1" through the remaining 5/8 into a 1/2 MDF scrap. That is 3/8 of bite;

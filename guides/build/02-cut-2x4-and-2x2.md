@@ -17,10 +17,10 @@ parallel factory edges.
 
 | board | cut | leftover |
 |---|---|---|
-| 8' #1 | TV rail 60-21/64 (end rail) | 35-43/64 |
-| 8' #2 | TV rail 60-21/64 (end rail) | 35-43/64 |
-| 6-1/2' #1 | TV rail 60-11/32 (middle rail, the one that is 1/64 longer) | 17-21/32 |
-| 47" | both tall rails, 17-1/8 each | 12-5/8 |
+| 8' #1 | TV rail 60-21/64 (end rail) | 35-35/64 |
+| 8' #2 | TV rail 60-21/64 (end rail) | 35-35/64 |
+| 6-1/2' #1 | TV rail 60-11/32 (middle rail, the one that is 1/64 longer) | 17-17/32 |
+| 47" | both tall rails, 17-1/8 each | 12-1/2 |
 | 6-1/2' #2 | untouched | 78 |
 
 2.3. Mark the middle TV rail "MIDDLE" on one end.
@@ -45,16 +45,19 @@ carry the bottom stringers).
 |---|---|---|
 | #1 | bottom stringer 60-9/16 + top-front stringer bay 1, 30-13/64 | 4-63/64 |
 | #2 | bottom stringer 60-9/16 + top-front stringer bay 6, 29-7/8 | 5-5/16 |
-| #3, #4 | bottom stringer 60-15/64 + top-front stringer 29-39/64 (bays 2, 3) | 5-59/64 each |
+| #3, #4 | bottom stringer 60-15/64 + top-front stringer 29-39/64 (bays 2, 3) | 5-29/32 each |
 | #5, #6 | bottom stringer 60-13/64 + top-front stringer 29-39/64 (bays 4, 5) | 5-15/16 each |
 | #7 | seven cross blocks, 12-3/8 each | 8-1/2 |
 
 The rear and front bottom stringers are each 60-9/16 + 60-13/64 + 60-15/64 = 181, so
 you get one of each length for the rear and one for the front.
 
-> **Top-front stringers:** cut them to the table only if you trust the wall. Otherwise
-> cut those six pieces at 31" and trim each to fit between the dividers in Stage 9.
-> There is no slack in this plan: leftovers are under 6" on six boards.
+> **Top-front stringers:** the lengths above are the model's. The cut list prefers 31"
+> blanks trimmed to fit between the dividers in Stage 9. If you've already cut them to
+> these lengths, bays 1 to 5 fit as long as each divider goes on its mark, measured from
+> the tall cabinet. Bay 6 (29-7/8) is set by the right wall: it fits only if the run is
+> 181 at step 9.6. There is no slack in this plan: leftovers are under 6" on six boards,
+> so none is long enough for a replacement.
 
 2.9. Leave board #8 whole. It becomes the 18 sleepers, cut in Stages 8 and 9. Keep the
 2x2 leftovers too: they are sleeper length, and three of them become end blocks later.
@@ -77,6 +80,8 @@ they drop onto the pins without forcing.
 2.14. Sight each spruce part for flatness. A shelf that rocks goes in the middle position.
 
 ### Label
+
+![Divider marks, packer, rail marks and door numbers](../diagrams/stage02-small-parts.svg)
 
 2.15. On a hidden face of every piece, pencil the part name and an arrow pointing to
 the front edge.

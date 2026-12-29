@@ -43,9 +43,8 @@ wall disappears in the door's 1/4 end gap.
 8.9. Do the same through the bottom rail. Check plumb after each screw: screws pull a box
 toward the wall.
 
-The stack is rail 1-1/2 + hardboard 1/8 + drywall 1/2 = 2-1/8. A 2x4 stud is only 1-1/2
-deep, so the screw's tip comes out the back of the stud by 3/8. Worth knowing if anything
-runs behind that wall.
+The stack is rail 1-1/2 + hardboard 1/8 + drywall 1/2 = 2-1/8, so 1-7/8 of the screw is
+in the stud. A 2x4 stud is 3-1/2 deep into the wall, so nothing comes out the back.
 
 ![Sections at a hanging rail: tall cabinet stack, TV rail stack, shimming a leaning left wall](../diagrams/06-tall-fixing-section.svg)
 

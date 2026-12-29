@@ -30,8 +30,10 @@ the MIDDLE rail 60-11/32, then 60-21/64. The butt joints land at 60-21/64 and 12
 from the tall cabinet (78-45/64 and 139-3/64 from the left wall), inside dividers 2 and 4.
 
 9.2. Pilot and drive one #10 x 4" into every stud, alternating high and low on the rail.
-The stack is rail 1-1/2 + drywall 1/2 = 2", so the tip comes out the back of the
-1-1/2 stud by 1/2.
+The stack is rail 1-1/2 + drywall 1/2 = 2", so 2" of the screw is in the 3-1/2 deep
+stud.
+
+![Sections at a hanging rail: the screw stacks](../diagrams/06-tall-fixing-section.svg)
 
 9.3. Stretch a string along the rail faces.
 
@@ -49,6 +51,8 @@ gap absorbs up to 1/8 either way without moving anything.
 16 + the lean; the 16-deep slab covers up to a 1/4 lean.
 
 ### Rear sleepers and rear stringer
+
+![Plan of all 18 sleepers](../diagrams/06-sleeper-plan.svg)
 
 9.8. Cut seven sleepers from board #8 and the 2x2 leftovers, 4-3/4 long.
 

@@ -6,6 +6,8 @@ convention), so elevations pass ``flip_y=True`` to put Z up.
 Style is fixed so every diagram in ``guides/diagrams`` reads the same:
 black lines on white, one hatch per material, dimension text in a mono font.
 """
+import os
+import textwrap
 from fractions import Fraction
 from html import escape
 
@@ -48,6 +50,9 @@ class Canvas:
         self.flip = flip_y
         self.parts = []
         self.title = title
+        # Notes panel drawn under the drawing. None = look the file up in
+        # diagram_notes.NOTES when it is saved; [] = no panel.
+        self.notes = None
 
     # --- coordinate mapping -------------------------------------------------
     def X(self, x):
@@ -237,21 +242,64 @@ class Canvas:
         self.text(x, y, s, size=size, anchor=anchor, color=color)
 
     # --- output -----------------------------------------------------------------
-    def svg(self):
+    def _notes_panel(self, W, top):
+        """Numbered notes under the drawing, sized to stay readable when the SVG is
+        scaled down to a page. Returns (height_px, svg_parts)."""
+        title, items = self.notes
+        size = max(14, min(30, round(W / 52)))
+        lh = size * 1.4
+        pad = size * 1.1
+        num_w = size * 2.2
+        maxch = max(30, int((W - 2 * pad - num_w) / (size * 0.62)))
+        rows = []
+        for i, n in enumerate(items, 1):
+            warn = n.startswith("WARNING")
+            for j, w in enumerate(textwrap.wrap(n, maxch)):
+                rows.append(("%d." % i if j == 0 else "", w, warn))
+        h = pad + lh * (len(rows) + 1.3) + pad * 0.6
+        out = [
+            f"<rect x='{pad/2:.1f}' y='{top:.1f}' width='{W - pad:.1f}' height='{h - pad/2:.1f}' "
+            f"fill='#f7f4ee' stroke='#111' stroke-width='1.2'/>",
+            f"<text x='{pad:.1f}' y='{top + pad + size/2:.1f}' font-size='{size*1.1:.0f}' "
+            f"font-weight='bold' fill='#111' dominant-baseline='middle' {FONT}>{escape(title)}</text>",
+        ]
+        y = top + pad + size / 2 + lh * 1.3
+        for num, w, warn in rows:
+            col = DIM if warn else "#111"
+            if num:
+                out.append(f"<text x='{pad + num_w - size*0.4:.1f}' y='{y:.1f}' font-size='{size}' "
+                           f"text-anchor='end' font-weight='bold' fill='{col}' dominant-baseline='middle' "
+                           f"{FONT}>{num}</text>")
+            out.append(f"<text x='{pad + num_w:.1f}' y='{y:.1f}' font-size='{size}' fill='{col}' "
+                       f"dominant-baseline='middle' {FONT}>{escape(w)}</text>")
+            y += lh
+        return h, out
+
+    def svg(self, name=None):
         W = (self.w_in + 2 * self.m) * self.s
         H = (self.h_in + 2 * self.m) * self.s
+        notes = self.notes
+        if notes is None and name:
+            from diagram_notes import NOTES
+            notes = NOTES.get(name)
+        extra_h, extra = 0, []
+        if notes:
+            self.notes = notes
+            extra_h, extra = self._notes_panel(W, H)
+            self.notes = notes
         title = f"<title>{escape(self.title)}</title>" if self.title else ""
         defs = (
             "<defs><pattern id='waste' width='8' height='8' patternUnits='userSpaceOnUse' "
             "patternTransform='rotate(45)'><line x1='0' y1='0' x2='0' y2='8' stroke='#999' stroke-width='1'/></pattern></defs>"
         )
-        body = "\n".join(self.parts)
+        body = "\n".join(self.parts + extra)
+        Ht = H + extra_h
         return (
-            f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 {W:.0f} {H:.0f}' width='{W:.0f}' height='{H:.0f}'>"
+            f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 {W:.0f} {Ht:.0f}' width='{W:.0f}' height='{Ht:.0f}'>"
             f"{title}{defs}<rect width='100%' height='100%' fill='white'/>\n{body}\n</svg>\n"
         )
 
     def save(self, path):
         with open(path, "w") as f:
-            f.write(self.svg())
+            f.write(self.svg(os.path.basename(path)))
         return path

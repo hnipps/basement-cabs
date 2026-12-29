@@ -57,7 +57,7 @@ MDF58 = 5 / 8.0                 # kicks, doors, tall right side
 MDF12 = 0.5                     # top slab
 HARDBOARD = 1 / 8.0             # tall back
 DRYWALL = 0.5
-STUD_D = 1.5                    # a 2x4 stud is 1-1/2 deep
+STUD_D = 3.5                    # a 2x4 stud is 3-1/2 deep into the wall (1-1/2 is its face)
 
 # guide 3, tall cabinet: bottom rail sits ON the 5/8 bottom, top rail tight under the top
 TALL_TOP = LINE_A + TALL_H
@@ -120,8 +120,8 @@ KICK_TV_JOINT_X = TALL_W + KICK_TV_P1
 SCREW_L = 4.0
 TALL_STACK = RAIL_T + HARDBOARD + DRYWALL     # 2-1/8
 TV_STACK = RAIL_T + DRYWALL                   # 2
-TALL_BITE = SCREW_L - TALL_STACK              # 1-7/8 claimed
-TV_BITE = SCREW_L - TV_STACK                  # 2 claimed
+TALL_BITE = SCREW_L - TALL_STACK              # 1-7/8 in the stud
+TV_BITE = SCREW_L - TV_STACK                  # 2 in the stud
 LEAN_SHIM = 1 / 8.0                           # 1/8 gap at the left wall
 DOOR_END_GAP = 1 / 4.0                        # 1/4 at the wall and at the tall cabinet
 
@@ -164,7 +164,7 @@ def wall_elevation(path):
     S, M = 6.2, 11.0
     HI = 98.0
     c = Canvas(WALL_W, HI, scale=S, margin=M, flip_y=True,
-               title="Guide 6 - rear wall front elevation: setting-out lines, stud band, fixings")
+               title="Stage 7 - rear wall front elevation: setting-out lines, stud band, fixings")
 
     # floor and the two end walls
     c.rect(-9, -3, WALL_W + 18, 3, fill=MAT["floor"], sw=0.8)
@@ -287,7 +287,7 @@ def sleeper_plan(path):
     # all outside the end walls, so it is much wider than the drawing needs.
     S, M = 6.2, 17.0
     c = Canvas(WALL_W, 62, scale=S, margin=M, flip_y=False,
-               title="Guide 6 - plan of all 18 sleepers")
+               title="Stages 8 and 9 - plan of all 18 sleepers")
 
     # rear wall at the top, end walls
     c.rect(-9, -2.5, WALL_W + 18, 2.5, fill=MAT["wall"], sw=0.8)
@@ -381,7 +381,7 @@ def tall_fixing_section(path):
     PANEL = 9.6                      # model-inch pitch between the three details
     TOP, SH = 5.0, 3.5               # section band: 3-1/2 of rail seen across the wall
     c = Canvas(3 * PANEL, 14.4, scale=S, margin=M, flip_y=False,
-               title="Guide 6 - section at a hanging rail: screw stacks and the leaning-wall shim")
+               title="Stage 8 - section at a hanging rail: screw stacks and the leaning-wall shim")
 
     def notes(panel_left, lines):
         for i, s_ in enumerate(lines):
@@ -407,7 +407,7 @@ def tall_fixing_section(path):
         # tip off the top of its own dashed tip line (drawn below).
         band, tipy = TOP - 0.9, TOP - 0.4
         c.dim_h(tip, face, 1.9, text="#10 x " + frac(SCREW_L), witness=(tipy, band))
-        c.dim_h(tip, x0 + STUD_D, 2.9, text=frac(bite) + " past the drywall",
+        c.dim_h(tip, x0 + STUD_D, 2.9, text=frac(bite) + " into the stud",
                 witness=(tipy, band))
         c.dim_h(x0 + STUD_D, face, 3.9, text=frac(stack_t) + " stack", witness=band)
         if bite > STUD_D:
@@ -425,17 +425,17 @@ def tall_fixing_section(path):
           TALL_BITE,
           ["rail " + frac(RAIL_T) + " + hardboard " + frac(HARDBOARD) + " + drywall "
            + frac(DRYWALL) + " = " + frac(TALL_STACK),
-           "guide 6 step 3 calls the remaining " + frac(TALL_BITE) + " stud bite,",
-           "but a 2x4 stud is only " + frac(STUD_D) + " deep, so the tip",
-           "comes out the back by " + frac(TALL_BITE - STUD_D) + "."])
+           frac(TALL_BITE) + " of the screw goes into the stud, and",
+           frac(STUD_D - TALL_BITE) + " of the " + frac(STUD_D) + " deep stud is left",
+           "behind the tip: nothing comes out the back."])
 
     stack(PANEL, "TV hanging rail",
           [(DRYWALL, MAT["wall"], "drywall"), (RAIL_T, MAT["2x4"], "rail")],
           TV_BITE,
           ["no back behind the TV rails: rail " + frac(RAIL_T) + " +",
-           "drywall " + frac(DRYWALL) + " = " + frac(TV_STACK) + ". CUTLIST calls the rest",
-           frac(TV_BITE) + " of stud bite; on the same " + frac(STUD_D) + " stud",
-           frac(TV_BITE - STUD_D) + " comes out the back."])
+           "drywall " + frac(DRYWALL) + " = " + frac(TV_STACK) + ", so " + frac(TV_BITE) + " goes into",
+           "the " + frac(STUD_D) + " deep stud and " + frac(STUD_D - TV_BITE) + " is left",
+           "behind the tip."])
 
     # third detail: shim between the cabinet side and a leaning left wall
     panel_left = 2 * PANEL
@@ -467,7 +467,7 @@ def kick_plan(path):
     # wall, all outside the wall rectangles.
     S, M = 6.2, 15.0
     c = Canvas(WALL_W, 60, scale=S, margin=M, flip_y=False,
-               title="Guide 6 - kick plan: three planes, one return")
+               title="Stage 10 - kick plan: three planes, one return")
 
     c.rect(-9, -2.5, WALL_W + 18, 2.5, fill=MAT["wall"], sw=0.8)
     c.rect(-5, 0, 5, 27, fill=MAT["wall"], sw=0.8)
@@ -567,65 +567,44 @@ def kick_plan(path):
 # 5. order strip
 # --------------------------------------------------------------------------------------
 def order_strip(path):
+    """The 12 stages of the build guide, shop row then install row."""
     S, M = 6.5, 3.0
-    W, H = 190.0, 66.0
-    c = Canvas(W, H, scale=S, margin=M, flip_y=False,
-               title="Guide 6 - order of work")
-
-    bw, gap, by, bh = 34.0, 5.0, 4.0, 15.0
-    stages = [
-        ["1. TALL CABINET", "sleepers, plumb,", "screw to studs"],
-        ["2. TV LADDER", "guide 3 'TV ladder'", "steps 1 to 10"],
-        ["3. KICKS", "tall, TV in 2 pieces,", "return"],
-        ["4. DOORS", "guide 4 'Hang'", "tall, then TV 1 to 6"],
-        ["5. TOP SLAB", "guide 7", "two pieces, jointed"],
+    W, H = 190.0, 50.0
+    c = Canvas(W, H, scale=S, margin=M, flip_y=False, title="Build guide - the 12 stages in order")
+    bw, gap, bh = 28.0, 4.4, 13.0
+    rows = [
+        ("IN THE SHOP", 4.0, [
+            ["1 SHEET GOODS", "cut (done)"],
+            ["2 2x4 + 2x2", "cut, label"],
+            ["3 TALL SIDES", "pin + plate holes"],
+            ["4 TALL BOX", "glue, pocket screws"],
+            ["5 DOORS", "trim, cups, plates"],
+            ["6 PAINT", "4 sessions, 1 week"],
+        ]),
+        ("ON THE WALL", 27.0, [
+            ["7 MARK WALLS", "studs, lines A-F"],
+            ["8 TALL CABINET", "sleepers, studs"],
+            ["9 TV LADDER", "rails first"],
+            ["10 KICKS", "tall, TV, return"],
+            ["11 DOORS", "tall, then 1 to 6"],
+            ["12 TOP SLAB", "glue, fill, paint"],
+        ]),
     ]
-    xs = [i * (bw + gap) for i in range(5)]
-    for x, lines in zip(xs, stages):
-        box(c, x, by, bw, bh, lines, fill="#f4f4f4", size=11)
-    for x in xs[:-1]:
-        arrow(c, x + bw + 0.6, by + bh / 2, x + bw + gap - 0.6, by + bh / 2, color=LINE, sw=1.4)
-
-    # bracket from stage 2 down to its ten sub-steps
-    x2 = xs[1] + bw / 2
-    c.line(x2, by + bh, x2, by + bh + 4.0, stroke=LINE, sw=1.0)
-    c.line(4.0, by + bh + 4.0, W - 4.0, by + bh + 4.0, stroke=LINE, sw=1.0)
-
-    subs = [
-        "1 level line E on the wall",
-        "2 three 2x4 rails to the studs",
-        "3 seven rear sleepers to line A",
-        "4 bottom rear stringer, 3 pieces",
-        "5 seven cross blocks",
-        "6 front sleepers + front stringer",
-        "7 three bottoms, rear edge scribed",
-        "8 five dividers, notched over the rail",
-        "9 six top-front stringers",
-        "10 check plumb, line E, front plane",
-    ]
-    cw, cgap, cy, ch = 36.0, 2.0, by + bh + 7.0, 8.0
-    for i, s in enumerate(subs):
-        col, row = i % 5, i // 5
-        x = col * (cw + cgap)
-        y = cy + row * (ch + 2.0)
-        # 9.5 keeps the longest sub-step ("8 five dividers...") inside its box
-        box(c, x, y, cw, ch, s, fill="white", size=9.5, dash="3 2")
-        if row == 0:
-            c.line(x + cw / 2, by + bh + 4.0, x + cw / 2, y, stroke=LINE, sw=0.6, dash="2 2")
-
-    c.text(0, cy + 2 * (ch + 2.0) + 4.5,
-           "Rails first: everything hangs off them, and nothing else squares the run.",
-           size=11, anchor="start")
-    c.text(0, cy + 2 * (ch + 2.0) + 8.5,
-           "Between 2 and 3: check bay 6 is " + frac(BAY6_CLEAR)
-           + " clear. If it is short, move divider 5 left and recut door 6",
-           size=11, anchor="start", color=DIM)
-    c.text(0, cy + 2 * (ch + 2.0) + 12.0,
-           "and the bay 6 top front stringer; the " + frac(DOOR_END_GAP)
-           + " end gap absorbs up to " + frac(1 / 8.0) + " either way.",
-           size=11, anchor="start", color=DIM)
-
-    caption(c, 0, H - 1.0, "06-order: sequence only, not to scale.")
+    for title, by, stages in rows:
+        c.text(0, by - 1.6, title, size=12, anchor="start", weight="bold")
+        xs = [i * (bw + gap) for i in range(len(stages))]
+        for x, lines in zip(xs, stages):
+            box(c, x, by, bw, bh, lines, fill="#f4f4f4" if not lines[0].startswith("1 ") else "#e4efe0", size=11)
+        for x in xs[:-1]:
+            arrow(c, x + bw + 0.5, by + bh / 2, x + bw + gap - 0.5, by + bh / 2, color=LINE, sw=1.4)
+    # carry from stage 6 down to stage 7
+    x6 = 5 * (bw + gap) + bw / 2
+    c.line(x6, 4.0 + bh, x6, 21.0, stroke=LINE, sw=1.0)
+    c.line(x6, 21.0, bw / 2, 21.0, stroke=LINE, sw=1.0)
+    arrow(c, bw / 2, 21.0, bw / 2, 27.0 - 0.5, color=LINE, sw=1.0)
+    c.text(x6 - 1.0, 23.2, "wait 2 days after paint before the ladder, 3 before doors", size=10,
+           anchor="end", color=DIM)
+    caption(c, 0, H - 1.0, "06-order: one file per stage in guides/build, in this order. Not to scale.")
     return c.save(path)
 
 
@@ -645,7 +624,7 @@ def build(outdir):
          "Kick plan: tall kick flush with the door face, TV kick in two pieces recessed "
          "2-1/2, and the 10-15/16 return between the planes"),
         ("06-order.svg", order_strip,
-         "Order of work: tall cabinet, TV ladder (guide 3 steps 1 to 10), kicks, doors, slab"),
+         "The 12 stages of the build, shop row then install row"),
     ]
     out = []
     for name, fn, cap in jobs:
