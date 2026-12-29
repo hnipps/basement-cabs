@@ -48,6 +48,8 @@ panelling. Everything you see is painted black.
 
 ![Whole-wall front elevation with the doors off](../diagrams/03-ladder-elevation.svg)
 
+![The 12 stages in order](../diagrams/06-order.svg)
+
 ### Words used throughout
 
 - **Front**: the door side. **Rear**: the wall side.

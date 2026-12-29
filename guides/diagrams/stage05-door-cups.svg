@@ -1,0 +1,120 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 489 961' width='489' height='961'><title>Stage 5 - hinge cups in the back face of the doors, door lying face down</title><defs><pattern id='waste' width='8' height='8' patternUnits='userSpaceOnUse' patternTransform='rotate(45)'><line x1='0' y1='0' x2='0' y2='8' stroke='#999' stroke-width='1'/></pattern></defs><rect width='100%' height='100%' fill='white'/>
+<text x='34.5' y='33.0' font-size='12' text-anchor='start' fill='#111' font-weight='bold' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>Tall door, BACK face up</text>
+<rect x='34.5' y='79.5' width='135.9' height='620.2' fill='#c9b6a0' stroke='#111' stroke-width='1.5' opacity='1.0'/>
+<line x1='170.4' y1='699.7' x2='170.4' y2='79.5' stroke='#c0392b' stroke-width='3.0'/>
+<text x='177.2' y='314.6' font-size='11' text-anchor='middle' fill='#c0392b' font-weight='bold' dominant-baseline='middle' font-family='Menlo, Consolas, monospace' transform='rotate(-90 177.2 314.6)'>HINGE EDGE</text>
+<circle cx='163.8' cy='673.4' r='5.167322834645669' fill='white' stroke='#111'/>
+<text x='151.1' y='673.4' font-size='10' text-anchor='end' fill='#1f4e79' font-weight='normal' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>3-1/2</text>
+<circle cx='163.8' cy='531.4' r='5.167322834645669' fill='white' stroke='#111'/>
+<text x='151.1' y='531.4' font-size='10' text-anchor='end' fill='#1f4e79' font-weight='normal' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>22-7/16</text>
+<circle cx='163.8' cy='389.3' r='5.167322834645669' fill='white' stroke='#111'/>
+<text x='151.1' y='389.3' font-size='10' text-anchor='end' fill='#1f4e79' font-weight='normal' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>41-3/8</text>
+<circle cx='163.8' cy='247.8' r='5.167322834645669' fill='white' stroke='#111'/>
+<text x='151.1' y='247.8' font-size='10' text-anchor='end' fill='#1f4e79' font-weight='normal' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>60-1/4</text>
+<circle cx='163.8' cy='105.8' r='5.167322834645669' fill='white' stroke='#111'/>
+<text x='151.1' y='105.8' font-size='10' text-anchor='end' fill='#1f4e79' font-weight='normal' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>79-3/16</text>
+<line x1='163.8' y1='710.9' x2='170.4' y2='710.9' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='161.0' y1='713.7' x2='166.6' y2='708.1' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='167.6' y1='713.7' x2='173.3' y2='708.1' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='163.8' y1='701.7' x2='163.8' y2='712.9' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<line x1='170.4' y1='701.7' x2='170.4' y2='712.9' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<rect x='75.2' y='704.7' width='84.6' height='12.5' fill='white' stroke='none'/>
+<text x='157.8' y='710.9' font-size='10' text-anchor='end' fill='#c0392b' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>7/8 (22.5 mm)</text>
+<line x1='34.5' y1='67.5' x2='170.4' y2='67.5' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='31.7' y1='70.3' x2='37.3' y2='64.7' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='167.6' y1='70.3' x2='173.3' y2='64.7' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='34.5' y1='77.5' x2='34.5' y2='65.5' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<line x1='170.4' y1='77.5' x2='170.4' y2='65.5' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<rect x='81.9' y='47.3' width='41.2' height='12.5' fill='white' stroke='none'/>
+<text x='102.5' y='53.5' font-size='10' text-anchor='middle' fill='#c0392b' font-weight='normal' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>18-1/8</text>
+<line x1='25.5' y1='699.7' x2='25.5' y2='79.5' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='22.7' y1='702.5' x2='28.3' y2='696.8' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='22.7' y1='82.3' x2='28.3' y2='76.7' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='32.5' y1='699.7' x2='23.5' y2='699.7' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<line x1='32.5' y1='79.5' x2='23.5' y2='79.5' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<rect x='-13.3' y='383.3' width='53.6' height='12.5' fill='white' stroke='none' transform='rotate(-90 13.5 389.6)'/>
+<text x='13.5' y='389.6' font-size='10' text-anchor='middle' fill='#c0392b' dominant-baseline='middle' font-family='Menlo, Consolas, monospace' transform='rotate(-90 13.5 389.6)'>82-11/16</text>
+<text x='102.5' y='723.7' font-size='10' text-anchor='middle' fill='#111' font-weight='normal' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>bottom edge</text>
+<text x='207.0' y='155.3' font-size='12' text-anchor='start' fill='#111' font-weight='bold' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>TV door, BACK face up (all 6 the same)</text>
+<rect x='207.0' y='201.8' width='224.9' height='107.8' fill='#c9b6a0' stroke='#111' stroke-width='1.5' opacity='1.0'/>
+<line x1='431.9' y1='309.7' x2='431.9' y2='201.8' stroke='#c0392b' stroke-width='3.0'/>
+<circle cx='425.2' cy='283.4' r='5.167322834645669' fill='white' stroke='#111'/>
+<circle cx='425.2' cy='228.1' r='5.167322834645669' fill='white' stroke='#111'/>
+<line x1='443.9' y1='309.7' x2='443.9' y2='283.4' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='441.1' y1='312.5' x2='446.7' y2='306.8' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='441.1' y1='286.2' x2='446.7' y2='280.6' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='433.9' y1='309.7' x2='445.9' y2='309.7' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<line x1='433.9' y1='283.4' x2='445.9' y2='283.4' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<rect x='455.9' y='290.3' width='35.0' height='12.5' fill='white' stroke='none'/>
+<text x='457.9' y='296.5' font-size='10' text-anchor='start' fill='#c0392b' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>3-1/2</text>
+<line x1='443.9' y1='228.1' x2='443.9' y2='201.8' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='441.1' y1='230.9' x2='446.7' y2='225.3' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='441.1' y1='204.7' x2='446.7' y2='199.0' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='433.9' y1='228.1' x2='445.9' y2='228.1' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<line x1='433.9' y1='201.8' x2='445.9' y2='201.8' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<rect x='455.9' y='208.7' width='35.0' height='12.5' fill='white' stroke='none'/>
+<text x='457.9' y='215.0' font-size='10' text-anchor='start' fill='#c0392b' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>3-1/2</text>
+<line x1='207.0' y1='189.8' x2='431.9' y2='189.8' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='204.2' y1='192.7' x2='209.8' y2='187.0' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='429.1' y1='192.7' x2='434.7' y2='187.0' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='207.0' y1='199.8' x2='207.0' y2='187.8' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<line x1='431.9' y1='199.8' x2='431.9' y2='187.8' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<rect x='292.6' y='169.6' width='53.6' height='12.5' fill='white' stroke='none'/>
+<text x='319.4' y='175.8' font-size='10' text-anchor='middle' fill='#c0392b' font-weight='normal' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>29-63/64</text>
+<line x1='198.0' y1='309.7' x2='198.0' y2='201.8' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='195.2' y1='312.5' x2='200.8' y2='306.8' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='195.2' y1='204.7' x2='200.8' y2='199.0' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='205.0' y1='309.7' x2='196.0' y2='309.7' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<line x1='205.0' y1='201.8' x2='196.0' y2='201.8' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<rect x='165.4' y='249.5' width='41.2' height='12.5' fill='white' stroke='none' transform='rotate(-90 186.0 255.8)'/>
+<text x='186.0' y='255.8' font-size='10' text-anchor='middle' fill='#c0392b' dominant-baseline='middle' font-family='Menlo, Consolas, monospace' transform='rotate(-90 186.0 255.8)'>14-3/8</text>
+<line x1='425.2' y1='320.9' x2='431.9' y2='320.9' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='422.4' y1='323.7' x2='428.1' y2='318.1' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='429.1' y1='323.7' x2='434.7' y2='318.1' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='425.2' y1='311.7' x2='425.2' y2='322.9' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<line x1='431.9' y1='311.7' x2='431.9' y2='322.9' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<rect x='336.6' y='314.7' width='84.6' height='12.5' fill='white' stroke='none'/>
+<text x='419.2' y='320.9' font-size='10' text-anchor='end' fill='#c0392b' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>7/8 (22.5 mm)</text>
+<text x='319.4' y='333.7' font-size='10' text-anchor='middle' fill='#c0392b' font-weight='normal' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>HINGE EDGE on the right (red)</text>
+<text x='207.0' y='461.5' font-size='12' text-anchor='start' fill='#111' font-weight='bold' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>Cup depth (section through a cup, drawn 6x)</text>
+<rect x='207.0' y='506.5' width='195.0' height='28.1' fill='#c9b6a0' stroke='#111' stroke-width='1.3' opacity='1.0'/>
+<rect x='274.5' y='506.5' width='62.0' height='22.1' fill='white' stroke='#111' stroke-width='1.0' opacity='1.0'/>
+<line x1='267.0' y1='528.7' x2='267.0' y2='506.5' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='264.2' y1='531.5' x2='269.8' y2='525.8' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='264.2' y1='509.4' x2='269.8' y2='503.7' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='272.5' y1='528.7' x2='265.0' y2='528.7' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<line x1='272.5' y1='506.5' x2='265.0' y2='506.5' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<rect x='182.8' y='511.4' width='72.2' height='12.5' fill='white' stroke='none'/>
+<text x='253.0' y='517.6' font-size='10' text-anchor='end' fill='#c0392b' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>12.5 mm cup</text>
+<line x1='344.0' y1='534.7' x2='344.0' y2='528.7' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='341.2' y1='537.5' x2='346.8' y2='531.8' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='341.2' y1='531.5' x2='346.8' y2='525.8' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='338.5' y1='534.7' x2='346.0' y2='534.7' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<line x1='338.5' y1='528.7' x2='346.0' y2='528.7' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<rect x='356.0' y='525.4' width='59.8' height='12.5' fill='white' stroke='none'/>
+<text x='358.0' y='531.7' font-size='10' text-anchor='start' fill='#c0392b' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>3 mm left</text>
+<line x1='274.5' y1='497.5' x2='336.5' y2='497.5' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='271.7' y1='500.4' x2='277.3' y2='494.7' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='333.7' y1='500.4' x2='339.3' y2='494.7' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='274.5' y1='504.5' x2='274.5' y2='495.5' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<line x1='336.5' y1='504.5' x2='336.5' y2='495.5' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<rect x='288.0' y='477.3' width='35.0' height='12.5' fill='white' stroke='none'/>
+<text x='305.5' y='483.5' font-size='10' text-anchor='middle' fill='#c0392b' font-weight='normal' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>35 mm</text>
+<text x='207.0' y='543.7' font-size='10' text-anchor='start' fill='#111' font-weight='normal' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>back face up; show face DOWN on scrap</text>
+<rect x='7.7' y='734.2' width='473.6' height='218.8' fill='#f7f4ee' stroke='#111' stroke-width='1.2'/>
+<text x='15.4' y='756.6' font-size='15' font-weight='bold' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>Stage 5, steps 5.4 to 5.8: hinge cups</text>
+<text x='40.6' y='782.0' font-size='14' text-anchor='end' font-weight='bold' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>1.</text>
+<text x='46.2' y='782.0' font-size='14' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>Door face DOWN on scrap: the hinge edge (left as</text>
+<text x='46.2' y='801.6' font-size='14' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>seen from the room) is on your RIGHT.</text>
+<text x='40.6' y='821.2' font-size='14' text-anchor='end' font-weight='bold' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>2.</text>
+<text x='46.2' y='821.2' font-size='14' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>Cup centres 7/8 (22.5 mm) in from the hinge edge.</text>
+<text x='40.6' y='840.8' font-size='14' text-anchor='end' font-weight='bold' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>3.</text>
+<text x='46.2' y='840.8' font-size='14' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>Tall door: five cups at 3-1/2, 22-7/16, 41-3/8,</text>
+<text x='46.2' y='860.4' font-size='14' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>60-1/4, 79-3/16 from the bottom edge.</text>
+<text x='40.6' y='880.0' font-size='14' text-anchor='end' font-weight='bold' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>4.</text>
+<text x='46.2' y='880.0' font-size='14' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>TV doors: two cups, 3-1/2 from the top and bottom</text>
+<text x='46.2' y='899.6' font-size='14' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>edges.</text>
+<text x='40.6' y='919.2' font-size='14' text-anchor='end' font-weight='bold' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>5.</text>
+<text x='46.2' y='919.2' font-size='14' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>35 mm Forstner with a depth stop at 12.5 mm,</text>
+<text x='46.2' y='938.8' font-size='14' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>leaving 3 mm. Go slowly: MDF burns.</text>
+</svg>

@@ -144,7 +144,7 @@ def nest_spruce_58(outdir):
     L, W = SPRUCE_SHEET
     ox, oy = 6.0, 3.0
     c = Canvas(ox + L + 3.0, oy + W + 4.5, scale=12.0, margin=0.5,
-               title="Guide 02 - 5/8 spruce nest, one 48 x 96 sheet")
+               title="Stage 1 - 5/8 spruce nest, one 48 x 96 sheet")
     _sheet(c, ox, oy, L, W, "5/8 spruce plywood")
 
     # --- rip 1: 23-11/16 full length -> tall left side
@@ -209,7 +209,7 @@ def nest_spruce_12(outdir):
     ox, oy = 6.0, 3.0
     inset_y = oy + W + 6.0
     c = Canvas(ox + L + 3.0, inset_y + DIV_H + 8.0, scale=11.5, margin=0.5,
-               title="Guide 02 - 1/2 spruce nest, TV bottoms and dividers")
+               title="Stage 1 - 1/2 spruce nest, TV bottoms and dividers")
     _sheet(c, ox, oy, L, W, "1/2 spruce plywood")
 
     div_no = 1
@@ -250,26 +250,28 @@ def nest_spruce_12(outdir):
     ix = ox + 4.0
     c.text(ix, inset_y - 2.4, "Inset: divider, right face  (notch at the rear top corner)",
            size=12, anchor="start", weight="bold")
-    pts = [(ix, inset_y + DIV_H), (ix, inset_y + NOTCH_UP), (ix + NOTCH_IN, inset_y + NOTCH_UP),
-           (ix + NOTCH_IN, inset_y), (ix + DIV_LEN, inset_y), (ix + DIV_LEN, inset_y + DIV_H)]
+    # Seen from the right (the bay the divider's door opens into), looking toward the
+    # left wall: the front edge is on the LEFT and the rear (wall) edge with the notch on
+    # the RIGHT. (Drawn the other way round, the view is the LEFT face.)
+    xr = ix + DIV_LEN
+    pts = [(ix, inset_y), (xr - NOTCH_IN, inset_y), (xr - NOTCH_IN, inset_y + NOTCH_UP),
+           (xr, inset_y + NOTCH_UP), (xr, inset_y + DIV_H), (ix, inset_y + DIV_H)]
     c.poly(pts, fill=MAT["spruce12"], sw=1.6)
-    c.rect(ix, inset_y, NOTCH_IN, NOTCH_UP, fill=MAT["waste"], stroke=DIM, sw=0.8, dash="4 3")
-    c.dim_h(ix, ix + NOTCH_IN, inset_y - 0.5, offset_px=-11, witness=inset_y)
-    # The notch depth goes on the LEFT, stacked outside the 12-1/2 overall: to the right of
-    # the notch it would sit on top of the "notch for the 2x4 rail" note.
-    c.dim_v(inset_y, inset_y + NOTCH_UP, ix - 4.0, witness=ix)
-    c.leader(ix + NOTCH_IN, inset_y + NOTCH_UP / 2, ix + NOTCH_IN + 1.6,
+    c.rect(xr - NOTCH_IN, inset_y, NOTCH_IN, NOTCH_UP, fill=MAT["waste"], stroke=DIM, sw=0.8, dash="4 3")
+    c.dim_h(xr - NOTCH_IN, xr, inset_y - 0.5, offset_px=-11, witness=inset_y)
+    c.dim_v(inset_y, inset_y + NOTCH_UP, xr + 1.6, witness=xr, offset_px=12)
+    c.leader(xr - NOTCH_IN, inset_y + NOTCH_UP / 2, xr - NOTCH_IN - 1.6,
              inset_y + NOTCH_UP / 2, dot=False)
-    c.text(ix + NOTCH_IN + 1.8, inset_y + NOTCH_UP / 2, "notch for the 2x4 rail",
-           size=8.5, anchor="start", box=True)
-    c.dim_h(ix, ix + DIV_LEN, inset_y + DIV_H + 1.6, offset_px=12, witness=inset_y + DIV_H)
+    c.text(xr - NOTCH_IN - 1.8, inset_y + NOTCH_UP / 2, "notch for the 2x4 rail",
+           size=8.5, anchor="end", box=True)
+    c.dim_h(ix, xr, inset_y + DIV_H + 1.6, offset_px=12, witness=inset_y + DIV_H)
     c.dim_v(inset_y, inset_y + DIV_H, ix - 1.0, witness=ix)
-    c.text(ix, inset_y + DIV_H + 3.4, "rear (wall)", size=10, anchor="start")
-    c.text(ix + DIV_LEN, inset_y + DIV_H + 3.4, "front", size=10, anchor="end")
-    c.text(ix + DIV_LEN / 2 + 1.2, inset_y + DIV_H / 2,
+    c.text(ix, inset_y + DIV_H + 3.4, "FRONT (room)", size=10, anchor="start", weight="bold")
+    c.text(xr, inset_y + DIV_H + 3.4, "REAR (wall)", size=10, anchor="end", weight="bold")
+    c.text(ix + DIV_LEN / 2 - 1.2, inset_y + DIV_H / 2 + 0.6,
            '"H" on this (RIGHT) face:', size=8.5, anchor="middle")
-    c.text(ix + DIV_LEN / 2 + 1.2, inset_y + DIV_H / 2 + 1.1,
-           "the hinge plates go here", size=8.5, anchor="middle")
+    c.text(ix + DIV_LEN / 2 - 1.2, inset_y + DIV_H / 2 + 1.7,
+           "front edge left, notch right", size=8.5, anchor="middle")
     _caption(c, ox, inset_y + DIV_H + 6.0,
              "Sheet plan, 1/2 spruce: three strips, each one TV bottom plus two dividers. Inset not to the sheet scale.")
     name = "02-nest-spruce-12.svg"
@@ -285,7 +287,7 @@ def nest_mdf_58(outdir):
     ox = 6.0
     oy1, oy2 = 3.0, 3.0 + W + 8.0
     c = Canvas(ox + L + 3.0, oy2 + W + 4.5, scale=11.0, margin=0.5,
-               title="Guide 02 - 5/8 MDF Nest A, two 49 x 97 sheets")
+               title="Stage 1 - 5/8 MDF Nest A, two 49 x 97 sheets")
 
     # ---------------- sheet 1
     _sheet(c, ox, oy1, L, W, "5/8 MDF sheet 1")
@@ -305,7 +307,7 @@ def nest_mdf_58(outdir):
     c.rect(ox, y, TALL_DOOR_BLANK, TALL_DOOR_W, fill=MAT["mdf58"])
     c.label(ox + TALL_DOOR_BLANK / 2, y + TALL_DOOR_W / 2 - 1.4,
             ["tall door blank", f"{frac(TALL_DOOR_BLANK)} x {frac(TALL_DOOR_W)}",
-             f"(finish {frac(TALL_H)} in guide 4)"], size=12)
+             f"(finish {frac(TALL_H)} in Stage 5)"], size=12)
     c.dim_h(ox, ox + TALL_DOOR_BLANK, y + TALL_DOOR_W - 1.2, offset_px=-12,
             witness=y + TALL_DOOR_W)
     c.dim_v(y, y + TALL_DOOR_W, ox - 1.0)
@@ -342,7 +344,7 @@ def nest_mdf_58(outdir):
             c.rect(x, y, DOOR_BLANK, DOOR_W, fill=MAT["mdf58"])
             c.label(x + DOOR_BLANK / 2, y + DOOR_W / 2 - 1.2,
                     [f"TV door {door_no} blank", f"{frac(DOOR_BLANK)} x {frac(DOOR_W)}",
-                     f"(finish {frac(DOOR_LEN)} in guide 4)"], size=10)
+                     f"(finish {frac(DOOR_LEN)} in Stage 5)"], size=10)
             door_no += 1
             x += DOOR_BLANK + KERF
             _kerf_v(c, x - KERF / 2, y, DOOR_W)
@@ -400,7 +402,7 @@ def nest_mdf_12_hardboard(outdir):
     ox = 6.0
     oy1, oy2 = 3.0, 3.0 + W1 + 8.0
     c = Canvas(ox + L1 + 3.0, oy2 + W2 + 4.5, scale=11.0, margin=0.5,
-               title="Guide 02 - 1/2 MDF slab sheet and the 1/8 hardboard sheet")
+               title="Stage 1 - 1/2 MDF slab sheet and the 1/8 hardboard sheet")
 
     # ---------------- 1/2 MDF
     _sheet(c, ox, oy1, L1, W1, "1/2 MDF")
@@ -428,7 +430,7 @@ def nest_mdf_12_hardboard(outdir):
     c.rect(ox, y, blank_r, SLAB_W, fill=MAT["mdf12"])
     c.label(ox + blank_r / 2, y + SLAB_W / 2 - 1.4,
             ["TV top slab, right piece", f"{frac(blank_r)} x {frac(SLAB_W)}",
-             f"leave {frac(OVERSIZE)} long: finish {frac(SLAB_R)} in guide 7"], size=12)
+             f"leave {frac(OVERSIZE)} long: finish {frac(SLAB_R)} in Stage 12"], size=12)
     c.dim_h(ox, ox + blank_r, y + SLAB_W - 1.2, offset_px=-12, witness=y + SLAB_W)
     c.dim_v(y, y + SLAB_W, ox - 1.0)
     _waste(c, ox + blank_r + KERF, y, L1 - blank_r - KERF, SLAB_W,
@@ -487,7 +489,7 @@ def sticks(outdir):
     rows4 = len(STICKS_2X4)
     height = oy + rows2 * pitch2 + 3.5 + rows4 * pitch4 + 4.0
     c = Canvas(ox + BOARD_2X2 + 6.0, height, scale=11.0, margin=0.5,
-               title="Guide 02 - crosscut plan for the 2x2 and 2x4 sticks")
+               title="Stage 2 - crosscut plan for the 2x2 and 2x4 sticks")
 
     c.text(ox, oy - 1.7, "2x2 SPF, eight 8' boards (square one end first, measure every length from it)",
            size=13, anchor="start", weight="bold")
@@ -510,7 +512,7 @@ def sticks(outdir):
         else:
             _waste(c, ox, y, BOARD_2X2, T2, None)
             c.text(ox + 1.0, y + T2 / 2,
-                   "board #8 (on hand): kick sleepers, cut to suit in guide 6", size=10,
+                   "board #8 (on hand): leave whole - 18 sleepers at 4-3/4, cut in Stages 8 and 9", size=10,
                    anchor="start", box=True)
         c.rect(ox, y, BOARD_2X2, T2, fill="none", stroke=LINE, sw=1.2)
         y += pitch2
@@ -564,7 +566,7 @@ def saw_guide(outdir):
     fy = by - FENCE_W               # top of the fence
     sy = by - shoe_t                # top of the saw base plate
     c = Canvas(ox + GUIDE_BASE_W + work_over + 4.5, 10.0, scale=34.0, margin=0.5,
-               title="Guide 02 - shop-made saw guide, cross-section")
+               title="Stage 1 - shop-made saw guide, cross-section")
 
     # --- top: how much base shows on the cut side, and the factory edge
     c.dim_h(ox, fx, 0.5, offset_px=12, witness=by,

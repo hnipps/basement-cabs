@@ -1,4 +1,4 @@
-<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1272 678' width='1272' height='678'><title>Guide 02 - 5/8 spruce nest, one 48 x 96 sheet</title><defs><pattern id='waste' width='8' height='8' patternUnits='userSpaceOnUse' patternTransform='rotate(45)'><line x1='0' y1='0' x2='0' y2='8' stroke='#999' stroke-width='1'/></pattern></defs><rect width='100%' height='100%' fill='white'/>
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1272 966' width='1272' height='966'><title>Stage 1 - 5/8 spruce nest, one 48 x 96 sheet</title><defs><pattern id='waste' width='8' height='8' patternUnits='userSpaceOnUse' patternTransform='rotate(45)'><line x1='0' y1='0' x2='0' y2='8' stroke='#999' stroke-width='1'/></pattern></defs><rect width='100%' height='100%' fill='white'/>
 <rect x='78.0' y='42.0' width='1152.0' height='576.0' fill='white' stroke='#111' stroke-width='1.8' opacity='1.0'/>
 <text x='78.0' y='22.8' font-size='13' text-anchor='start' fill='#111' font-weight='bold' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>5/8 spruce plywood  96 x 48</text>
 <rect x='78.0' y='42.0' width='992.2' height='284.2' fill='#e9d3a8' stroke='#111' stroke-width='1.2' opacity='1.0'/>
@@ -79,4 +79,16 @@
 <text x='598.5' y='634.8' font-size='11' text-anchor='middle' fill='#111' font-weight='normal' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>five blanks 17-1/4 wide  (5 x 17-1/4 = 86-1/4 along the length)</text>
 <text x='1230.0' y='22.8' font-size='11' text-anchor='end' fill='#c0392b' font-weight='normal' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>kerf 1/8 (dashed);  23-11/16 + kerf + 23-11/16 = 47-1/2, so a true 48 sheet only</text>
 <text x='78.0' y='656.4' font-size='11' text-anchor='start' fill='#555' font-weight='normal' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>Sheet plan, 5/8 spruce: one full-length rip for the tall left side, five blanks from the rest.</text>
+<rect x='13.2' y='678.0' width='1245.6' height='274.3' fill='#f7f4ee' stroke='#111' stroke-width='1.2'/>
+<text x='26.4' y='716.4' font-size='26' font-weight='bold' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>Stage 1: 5/8 spruce sheet (done)</text>
+<text x='69.6' y='760.1' font-size='24' text-anchor='end' font-weight='bold' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>1.</text>
+<text x='79.2' y='760.1' font-size='24' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>Needs a true 48 x 96 sheet: 23-11/16 + kerf + 23-11/16 = 47-1/2.</text>
+<text x='69.6' y='793.7' font-size='24' text-anchor='end' font-weight='bold' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>2.</text>
+<text x='79.2' y='793.7' font-size='24' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>Rip 23-11/16 full length, cross-cut the tall left side at 82-11/16.</text>
+<text x='69.6' y='827.3' font-size='24' text-anchor='end' font-weight='bold' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>3.</text>
+<text x='79.2' y='827.3' font-size='24' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>Five blanks at 17-1/4 from the 24-3/16 strip: top and bottom 23-11/16 x</text>
+<text x='79.2' y='860.9' font-size='24' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>17-1/8, three shelves 23-1/16 x 17-1/16.</text>
+<text x='69.6' y='894.5' font-size='24' text-anchor='end' font-weight='bold' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>4.</text>
+<text x='79.2' y='894.5' font-size='24' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>Shelves are 5/8 short of the front edge and 1/16 narrow so they drop onto the</text>
+<text x='79.2' y='928.1' font-size='24' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>pins.</text>
 </svg>

@@ -224,7 +224,7 @@ def doors_closed_elevation(path):
     c.leader(DOOR_LEFT[0], q(DOOR_BOT + CUP_END), q(DOOR_LEFT[0] + 12.0), 40.0)
     c.label(q(DOOR_LEFT[0] + 13.0), 41.2,
             ["every TV door hinges on its LEFT edge and opens right;",
-             "cups %s from the door top and bottom (guide 4)" % f(CUP_END)],
+             "cups %s from the door top and bottom (Stage 5)" % f(CUP_END)],
             size=NOTE, anchor="start")
 
     # --- widths: overall, then the two units -------------------------------
@@ -440,7 +440,7 @@ def hinge_plan_detail(path):
              "the bay 1 end block), glued and screwed to the",
              "tall side's outer face at the plate height; front",
              "face on the TV door plane, so the plate holes land",
-             "%s from the wall (guide 4, \"Mounting plates\")."
+             "%s from the wall (Stage 5, step 5.13)."
              % f(15 + 3 / 8.0 - PLATE_BACK)],
             size=NOTE, anchor="start")
     c.leader(q(face - T58 / 2), TALL_CUT, q(NX_B - 0.2), 7.1)

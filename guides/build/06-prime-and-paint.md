@@ -33,6 +33,8 @@ Primer: Zinsser 1-2-3, one gallon covers everything. Colour: Behr Premium Plus b
 eggshell, one gallon. Eggshell, not satin or gloss: it hides the slab seam and roller
 texture.
 
+![The four paint sessions and the cure times](../diagrams/stage06-paint-schedule.svg)
+
 ### Prep
 
 6.1. Pencil the number on the back of each door if it has worn off. Pencil survives

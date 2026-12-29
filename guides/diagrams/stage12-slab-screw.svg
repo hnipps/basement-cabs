@@ -1,0 +1,55 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 386' width='760' height='386'><title>Stage 12 - screw up through a top-front stringer into the slab</title><defs><pattern id='waste' width='8' height='8' patternUnits='userSpaceOnUse' patternTransform='rotate(45)'><line x1='0' y1='0' x2='0' y2='8' stroke='#999' stroke-width='1'/></pattern></defs><rect width='100%' height='100%' fill='white'/>
+<rect x='180.0' y='104.0' width='60.0' height='60.0' fill='#f0c070' stroke='#111' stroke-width='1.5' opacity='1.0'/>
+<rect x='60.0' y='84.0' width='300.0' height='20.0' fill='#dccdbc' stroke='#111' stroke-width='1.5' opacity='1.0'/>
+<rect x='200.0' y='129.0' width='20.0' height='35.0' fill='white' stroke='#111' stroke-width='1.0' opacity='1.0'/>
+<line x1='210.0' y1='129.0' x2='210.0' y2='89.0' stroke='#8b3a00' stroke-width='3.0'/>
+<line x1='202.0' y1='129.0' x2='218.0' y2='129.0' stroke='#8b3a00' stroke-width='3.0'/>
+<line x1='156.0' y1='164.0' x2='156.0' y2='129.0' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='153.2' y1='166.8' x2='158.8' y2='161.2' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='153.2' y1='131.8' x2='158.8' y2='126.2' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='178.0' y1='164.0' x2='154.0' y2='164.0' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<line x1='178.0' y1='129.0' x2='154.0' y2='129.0' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<rect x='47.0' y='140.2' width='97.0' height='12.5' fill='white' stroke='none'/>
+<text x='142.0' y='146.5' font-size='10' text-anchor='end' fill='#c0392b' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>7/8 counterbore</text>
+<line x1='264.0' y1='129.0' x2='264.0' y2='104.0' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='261.2' y1='131.8' x2='266.8' y2='126.2' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='261.2' y1='106.8' x2='266.8' y2='101.2' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='242.0' y1='129.0' x2='266.0' y2='129.0' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<line x1='242.0' y1='104.0' x2='266.0' y2='104.0' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<rect x='264.7' y='110.2' width='22.6' height='12.5' fill='white' stroke='none' transform='rotate(-90 276.0 116.5)'/>
+<text x='276.0' y='116.5' font-size='10' text-anchor='middle' fill='#c0392b' dominant-baseline='middle' font-family='Menlo, Consolas, monospace' transform='rotate(-90 276.0 116.5)'>5/8</text>
+<line x1='328.0' y1='104.0' x2='328.0' y2='89.0' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='325.2' y1='106.8' x2='330.8' y2='101.2' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='325.2' y1='91.8' x2='330.8' y2='86.2' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='242.0' y1='104.0' x2='330.0' y2='104.0' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<line x1='242.0' y1='89.0' x2='330.0' y2='89.0' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<rect x='340.0' y='90.2' width='53.6' height='12.5' fill='white' stroke='none'/>
+<text x='342.0' y='96.5' font-size='10' text-anchor='start' fill='#c0392b' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>3/8 bite</text>
+<line x1='392.0' y1='104.0' x2='392.0' y2='84.0' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='389.2' y1='106.8' x2='394.8' y2='101.2' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='389.2' y1='86.8' x2='394.8' y2='81.2' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='362.0' y1='104.0' x2='394.0' y2='104.0' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<line x1='362.0' y1='84.0' x2='394.0' y2='84.0' stroke='#c0392b' stroke-width='0.6' opacity='0.8'/>
+<rect x='404.0' y='87.8' width='53.6' height='12.5' fill='white' stroke='none'/>
+<text x='406.0' y='94.0' font-size='10' text-anchor='start' fill='#c0392b' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>1/2 slab</text>
+<line x1='200.0' y1='180.0' x2='220.0' y2='180.0' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='197.2' y1='182.8' x2='202.8' y2='177.2' stroke='#c0392b' stroke-width='0.9'/>
+<line x1='217.2' y1='182.8' x2='222.8' y2='177.2' stroke='#c0392b' stroke-width='0.9'/>
+<rect x='224.0' y='173.8' width='47.4' height='12.5' fill='white' stroke='none'/>
+<text x='226.0' y='180.0' font-size='10' text-anchor='start' fill='#c0392b' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>1/2 dia</text>
+<text x='496.0' y='94.0' font-size='12' text-anchor='start' fill='#111' font-weight='normal' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>#8 x 1 screw:</text>
+<text x='496.0' y='109.0' font-size='12' text-anchor='start' fill='#111' font-weight='normal' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>5/8 of stringer</text>
+<text x='496.0' y='124.0' font-size='12' text-anchor='start' fill='#111' font-weight='normal' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>+ 3/8 into the slab.</text>
+<text x='496.0' y='139.0' font-size='12' text-anchor='start' fill='#111' font-weight='normal' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>Longer comes</text>
+<text x='496.0' y='154.0' font-size='12' text-anchor='start' fill='#111' font-weight='normal' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>through the top.</text>
+<text x='210.0' y='212.0' font-size='11' text-anchor='middle' fill='#111' font-weight='normal' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>drill and drive from below</text>
+<rect x='8.2' y='248.0' width='743.5' height='129.4' fill='#f7f4ee' stroke='#111' stroke-width='1.2'/>
+<text x='16.5' y='272.0' font-size='16' font-weight='bold' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>Stage 12, step 12.7: screw from below</text>
+<text x='43.5' y='299.3' font-size='15' text-anchor='end' font-weight='bold' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>1.</text>
+<text x='49.5' y='299.3' font-size='15' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>Counterbore 1/2 diameter, 7/8 deep up into the stringer.</text>
+<text x='43.5' y='320.3' font-size='15' text-anchor='end' font-weight='bold' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>2.</text>
+<text x='49.5' y='320.3' font-size='15' fill='#111' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>#8 x 1 through the remaining 5/8 of stringer gives 3/8 in the 1/2 slab.</text>
+<text x='43.5' y='341.3' font-size='15' text-anchor='end' font-weight='bold' fill='#c0392b' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>3.</text>
+<text x='49.5' y='341.3' font-size='15' fill='#c0392b' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>WARNING: anything longer comes through the top. Test one on an offcut</text>
+<text x='49.5' y='362.3' font-size='15' fill='#c0392b' dominant-baseline='middle' font-family='Menlo, Consolas, monospace'>first.</text>
+</svg>
